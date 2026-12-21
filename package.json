@@ -1,0 +1,1 @@
+{"description":"REINFORCE policy gradient from scratch in JavaScript: softmax policy, baseline, entropy bonus, verified against known optima on a bandit and a gridworld.","engines":{"node":">=18"},"license":"MIT","main":"src/train.js","name":"policy-gradient-lab","scripts":{"demo":"node examples/demo.js","test":"node --test"},"type":"commonjs","version":"1.0.0"}
